@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+British_Shorthair,0.8438,0.9643,0.9,28,baseline
+Russian_Blue,0.9583,0.8214,0.8846,28,baseline
+german_shorthaired,1.0,1.0,1.0,27,baseline
+samoyed,1.0,1.0,1.0,30,baseline
+macro,0.9505,0.9464,0.9462,113,baseline
+accuracy,0.9469,0.9469,0.9469,113,baseline
+British_Shorthair,0.8485,1.0,0.918,28,gradual_aug
+Russian_Blue,1.0,0.8214,0.902,28,gradual_aug
+german_shorthaired,0.9643,1.0,0.9818,27,gradual_aug
+samoyed,1.0,0.9667,0.9831,30,gradual_aug
+macro,0.9532,0.947,0.9462,113,gradual_aug
+accuracy,0.9469,0.9469,0.9469,113,gradual_aug
